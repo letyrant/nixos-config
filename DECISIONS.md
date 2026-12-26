@@ -19,7 +19,7 @@
 
 Index officiel du canal nixos-26.11 consulté le 2026-12-26. Présence vérifiée, rien n'a été construit.
 
-- Études : `obsidian` (non libre), `zotero`, `texliveMedium` ou `texliveFull`, `python3`, `vscode` (non libre) ou `vscodium`. Jupyter : paquet non vérifié.
+- Études : `obsidian` (non libre), `zotero`, `texliveMedium` ou `texliveFull`, `python3`, `vscode` (non libre) ou `vscodium`. Jupyter : `jupyter` ou `python3Packages.jupyterlab`.
 - Musique : `spotify` (non libre, pas d'aarch64), `deezer-desktop` (non officiel, non libre) ou `deezer-enhanced` (non officiel).
 - Communication : `discord` (non libre, pas d'aarch64), `zapzap` ou `whatsapp-electron` (WhatsApp, non officiels).
 - Jeu, module séparé : options `programs.steam.enable`, `programs.gamemode.enable`, `programs.gamescope.enable`.
