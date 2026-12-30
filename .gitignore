@@ -1,3 +1,5 @@
 # Lien créé par nixos-rebuild build
 result
 result-*
+# Disque de la machine virtuelle
+*.qcow2
