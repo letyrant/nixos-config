@@ -5,10 +5,11 @@
 - 2026-12-26 : bureau Hyprland. Raison : demande de Louis.
 - 2026-12-26 : configuration modulaire, versionnée avec git. Raison : claire, reproductible, maintenable seul.
 - 2026-12-26 : données stockées uniquement sur labrat01, pour l'instant. Raison : règle de Louis.
+- 2026-12-30 : premier essai en machine virtuelle, avant toute installation sur disque. Raison : choix de Louis ; permet d'essayer sans toucher aux disques.
 
 ## Questions ouvertes
 
-- Machine, architecture, carte graphique, NixOS installé ou non, version.
+- Machine hôte de la VM, architecture, carte graphique, logiciel de virtualisation, version de NixOS.
 - Flake ou canaux classiques.
 - Home Manager ou non.
 - Conteneurs : sens de « comme celui-ci », Docker ou Podman.
