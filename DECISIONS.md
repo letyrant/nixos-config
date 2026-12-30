@@ -17,7 +17,7 @@
 
 ## Questions ouvertes
 
-- Machine hôte de la VM, architecture, carte graphique, logiciel de virtualisation, version de NixOS.
+- Machine hôte de la VM, architecture, carte graphique, logiciel de virtualisation.
 - adastra (`letyrant/adastra`) : dépôt inaccessible sans identifiant le 2026-12-30 (privé ou autre nom).
 - Conteneurs : sens de « comme celui-ci », Docker ou Podman.
 - Client WhatsApp, client Deezer.
